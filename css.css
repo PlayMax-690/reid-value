@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-image:url('steam.jpeg');
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h1{
+    text-align: center;
+    font-family:fantasy;
+}
+.value{
+    font-family: fantasy;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+span{
+    display: flex;
+    justify-content: center;
+    align-items: baseline;
+}
+.button{
+    background-color: rgb(211, 185, 38);
+    width: 170px;
+    height: 47px;
+    border-radius: 80px;
+    display: flex;
+    align-items: center;
+}
+.button:hover{
+    cursor: pointer;
+    background-color: rgb(143, 105, 23);
+}
+.imgSulf{
+    background-image: url('sulf.jpeg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 50px;
+    height: 50px;
+}
