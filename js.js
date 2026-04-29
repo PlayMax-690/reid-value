@@ -1,11 +1,14 @@
 let sulfure = document.getElementById('valSulf');
 let value = 0;
-sulfure.textContent = value;
-function addSulfur(){
-    value +=1920;
+renderSulfure();
+function renderSulfure(){
     sulfure.textContent = value;
 }
-function zeroSulfur(){
-    value =0;
-    sulfure.textContent = value;
+function addSulfur(amount){
+    value += amount;
+    renderSulfure();
+}
+function resetSulfure(){
+    value = 0;
+    renderSulfure();
 }
